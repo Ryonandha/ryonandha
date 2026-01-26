@@ -1,3 +1,5 @@
+[![Typing SVG](<https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2334D0&width=435&lines=Information+Systems+Student;Web+Developer+(Laravel+%2F+React);Machine+Learning+Enthusiast;Freelancer>)](https://git.io/typing-svg)
+
 # 💫 About Me:
 🎓 I am an Information Systems student at **STIKOM Yos Sudarso Purwokerto** (7th Semester).<br>
 🔭 I’m currently working on my Undergraduate Thesis: **Mental Health Early Detection System using IndoBERT**.<br>
