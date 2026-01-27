@@ -41,6 +41,16 @@
 
 ---
 
+## 💼 Freelance Services
+
+Saya menerima jasa/joki untuk kebutuhan berikut:
+
+- **Data Entry & Processing:** Input data Excel, cleaning data, labeling data untuk dataset AI.
+- **Web Development:** Pembuatan website sederhana, landing page, atau tugas kuliah (Laravel/PHP Native).
+- **Statistik & Analisis Data:** Pengolahan data statistik sederhana.
+
+---
+
 ## 🎮 Hobbies & Interests
 *Strategies off the keyboard*
 <br>
