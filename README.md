@@ -61,7 +61,6 @@ Saya menerima jasa/joki untuk kebutuhan berikut:
 ## 📊 GitHub Stats
 <p align="left">
 <img src="https://github-readme-stats.vercel.app/api?username=Ryonandha&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="Ryonandha's Stats" width="48%" />
-<img src="https://nirzak-streak-stats.vercel.app/?user=Ryonandha&theme=tokyonight&hide_border=false" alt="Ryonandha's Streak" width="48%" />
 </p>
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryonandha&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Langs" />
